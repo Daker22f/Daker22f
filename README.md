@@ -18,7 +18,7 @@
 <div align="center">
   <img src="./assets/d4.svg" alt="04 · Conecta" width="100%">
   <br>
-  <a href="www.linkedin.com/in/robert-carrasco-136963372"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/robert-carrasco-136963372/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/abdiel22529?s=21"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.instagram.com/trebor_dev?igsh=MWJ6cWV2bm1jYzQyeA%3D%3D&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@_fancy.man?_t=ZS-907Gg1VzH1U&_r=1"><img src="https://img.shields.io/badge/TikTok-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
